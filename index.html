@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Зимнее солнцестояние 2026 — практики возвращения света</title>
+  <meta name="description" content="Практики на зимнее солнцестояние 21–22 декабря 2026 года: очищение пространства, тела и души, отпускание старого, ритуал с водой на удачу и наполнение новым.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #07110f;
+      --bg-2: #0b1714;
+      --panel: rgba(255, 255, 255, 0.045);
+      --panel-2: rgba(255, 255, 255, 0.07);
+      --cream: #f2ead8;
+      --cream-soft: #d9d0bd;
+      --gold: #d6b36a;
+      --gold-soft: #f0d79b;
+      --green: #7ab496;
+      --muted: #a7b4aa;
+      --line: rgba(214, 179, 106, 0.24);
+      --line-soft: rgba(255, 255, 255, 0.09);
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+      --radius: 22px;
+      --radius-sm: 14px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--cream);
+      font-family: "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(214, 179, 106, 0.13), transparent 28%),
+        radial-gradient(circle at 82% 0%, rgba(122, 180, 150, 0.08), transparent 30%),
+        radial-gradient(circle at 50% 55%, rgba(214, 179, 106, 0.045), transparent 35%),
+        linear-gradient(180deg, #07110f 0%, #0a1512 45%, #07110f 100%);
+      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    ::selection {
+      background: rgba(214, 179, 106, 0.35);
+      color: #fff;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(100% - 40px, var(--max));
+      margin: 0 auto;
+    }
+
+    /* ---------- TOPBAR ---------- */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(7, 17, 15, 0.78);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line-soft);
+    }
+
+    .topbar-inner {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--gold-soft);
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 17px;
+      color: var(--gold);
+      background: rgba(214, 179, 106, 0.07);
+    }
+
+    .nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+    }
+
+    .nav a:hover { color: var(--gold-soft); }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 108px 0 92px;
+      border-bottom: 1px solid var(--line-soft);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 620px;
+      height: 620px;
+      left: 50%;
+      top: 2%;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(214, 179, 106, 0.16), transparent 66%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,0.18) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 70% 18%, rgba(255,255,255,0.14) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 85% 62%, rgba(255,255,255,0.12) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 12% 74%, rgba(255,255,255,0.10) 0 1px, transparent 1.5px);
+      background-size: 190px 190px, 240px 240px, 210px 210px, 280px 280px;
+      opacity: 0.55;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--gold-soft);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: rgba(214, 179, 106, 0.06);
+    }
+
+    .badge span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 18px rgba(214, 179, 106, 0.9);
+    }
+
+    h1, h2, h3 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 600;
+      line-height: 1.05;
+      margin: 0;
+    }
+
+    h1 {
+      margin-top: 26px;
+      font-size: clamp(52px, 9vw, 108px);
+      letter-spacing: -0.02em;
+      color: var(--cream);
+    }
+
+    .hero-subtitle {
+      margin: 10px 0 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(26px, 4vw, 44px);
+      font-weight: 400;
+      font-style: italic;
+      color: var(--gold-soft);
+    }
+
+    .hero-lead {
+      max-width: 720px;
+      margin: 26px auto 0;
+      color: var(--cream-soft);
+      font-size: clamp(15px, 2vw, 18px);
+      font-weight: 300;
+    }
+
+    .hero-meta {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 18px;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-meta span::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 11px;
+    }
+
+    .hero-actions {
+      margin-top: 34px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 0 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #10150f;
+      box-shadow: 0 12px 36px rgba(214, 179, 106, 0.22);
+    }
+
+    .btn-primary:hover { background: var(--gold-soft); }
+
+    .btn-secondary {
+      border-color: var(--line);
+      color: var(--gold-soft);
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    .btn-secondary:hover { background: rgba(214, 179, 106, 0.08); }
+
+    /* ---------- SECTIONS ---------- */
+    .section {
+      padding: 82px 0;
+      border-bottom: 1px solid var(--line-soft);
+    }
+
+    .section:last-of-type { border-bottom: none; }
+
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 34px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      font-size: clamp(34px, 5vw, 56px);
+      color: var(--cream);
+    }
+
+    .section-lead {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      font-weight: 300;
+    }
+
+    /* ---------- QUOTE ---------- */
+    .quote {
+      padding: 28px 30px;
+      border-left: 2px solid var(--gold);
+      background: linear-gradient(90deg, rgba(214, 179, 106, 0.09), rgba(255, 255, 255, 0.02));
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(22px, 3vw, 32px);
+      line-height: 1.35;
+      color: var(--gold-soft);
+      font-style: italic;
+    }
+
+    /* ---------- MATERIALS ---------- */
+    .materials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .material-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 20px;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-sm);
+      background: var(--panel);
+    }
+
+    .material-num {
+      width: 34px;
+      height: 34px;
+      flex: 0 0 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+
+    .material-card strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--cream);
+    }
+
+    .material-card small {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .note-line {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .note-line strong { color: var(--gold-soft); }
+
+    /* ---------- TIMELINE ---------- */
+    .steps {
+      display: grid;
+      gap: 18px;
+    }
+
+    .step {
+      position: relative;
+      display: grid;
+      grid-template-columns: 170px 1fr;
+      gap: 26px;
+      padding: 30px;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(255,255,255,0.055), rgba(255,255,255,0.025));
+      box-shadow: var(--shadow);
+    }
+
+    .step-date {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      line-height: 1.5;
+    }
+
+    .step-num {
+      display: block;
+      margin-bottom: 10px;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 58px;
+      line-height: 0.9;
+      color: rgba(214, 179, 106, 0.28);
+    }
+
+    .step h3 {
+      font-size: clamp(28px, 3.4vw, 40px);
+      color: var(--cream);
+      margin-bottom: 16px;
+    }
+
+    .step p { margin: 0 0 12px; color: var(--cream-soft); }
+
+    .step ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--cream-soft);
+    }
+
+    .step li { margin-bottom: 8px; }
+
+    .step li::marker { color: var(--gold); }
+
+    .ritual-text {
+      margin: 16px 0;
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: rgba(214, 179, 106, 0.06);
+      color: var(--gold-soft);
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(20px, 2.4vw, 26px);
+      font-style: italic;
+      line-height: 1.4;
+    }
+
+    .mini-steps {
+      counter-reset: ritual;
+      list-style: none;
+      padding-left: 0 !important;
+    }
+
+    .mini-steps li {
+      position: relative;
+      padding-left: 36px;
+      margin-bottom: 10px;
+    }
+
+    .mini-steps li::before {
+      counter-increment: ritual;
+      content: counter(ritual);
+      position: absolute;
+      left: 0;
+      top: 2px;
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--gold);
+      font-size: 11px;
+    }
+
+    /* ---------- PRAYERS ---------- */
+    .prayer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 18px;
+    }
+
+    .prayer-card {
+      padding: 28px;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius);
+      background: var(--panel);
+    }
+
+    .prayer-card h3 {
+      font-size: 30px;
+      color: var(--gold-soft);
+      margin-bottom: 16px;
+    }
+
+    .prayer-text {
+      margin: 0;
+      color: var(--cream-soft);
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(20px, 2.2vw, 25px);
+      line-height: 1.55;
+    }
+
+    /* ---------- CHECKLIST ---------- */
+    .checklist-wrap {
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .checklist-card {
+      padding: 26px;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius);
+      background: var(--panel);
+    }
+
+    .checklist {
+      display: grid;
+      gap: 10px;
+    }
+
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      color: var(--cream-soft);
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .checklist label:hover {
+      background: rgba(255,255,255,0.035);
+      border-color: var(--line-soft);
+    }
+
+    .checklist input {
+      width: 18px;
+      height: 18px;
+      margin-top: 3px;
+      flex: 0 0 18px;
+      accent-color: var(--gold);
+      cursor: pointer;
+    }
+
+    .checklist input:checked + span {
+      color: var(--muted);
+      text-decoration: line-through;
+      text-decoration-color: rgba(214, 179, 106, 0.55);
+    }
+
+    .progress-card {
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(214,179,106,0.09), rgba(255,255,255,0.025));
+      position: sticky;
+      top: 90px;
+    }
+
+    .progress-card h3 {
+      font-size: 28px;
+      color: var(--gold-soft);
+      margin-bottom: 10px;
+    }
+
+    .progress-text {
+      font-size: 15px;
+      color: var(--cream-soft);
+      margin: 0 0 16px;
+    }
+
+    .reset-btn {
+      width: 100%;
+      min-height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--gold-soft);
+      font-family: inherit;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .reset-btn:hover { background: rgba(214, 179, 106, 0.08); }
+
+    /* ---------- FOOTER ---------- */
+    .footer {
+      padding: 42px 0 56px;
+      border-top: 1px solid var(--line-soft);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px 28px;
+      align-items: center;
+    }
+
+    .footer strong { color: var(--gold-soft); font-weight: 600; }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 900px) {
+      .materials-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .prayer-grid { grid-template-columns: 1fr; }
+      .checklist-wrap { grid-template-columns: 1fr; }
+      .progress-card { position: static; }
+    }
+
+    @media (max-width: 760px) {
+      .topbar-inner { padding: 12px 0; align-items: flex-start; flex-direction: column; gap: 10px; }
+      .nav { justify-content: flex-start; gap: 14px; }
+      .nav a { font-size: 11px; }
+      .hero { padding: 80px 0 70px; }
+      .section { padding: 64px 0; }
+      .step { grid-template-columns: 1fr; gap: 10px; padding: 24px; }
+      .step-num { font-size: 46px; margin-bottom: 4px; }
+      .quote { padding: 22px; }
+    }
+
+    @media (max-width: 520px) {
+      .container { width: min(100% - 28px, var(--max)); }
+      .materials-grid { grid-template-columns: 1fr; }
+      .hero-actions .btn { width: 100%; }
+      .badge { font-size: 10px; padding: 8px 12px; }
+    }
+
+    /* ---------- PRINT ---------- */
+    @media print {
+      .topbar, .hero-actions, .reset-btn { display: none !important; }
+      body { background: #fff !important; color: #111 !important; }
+      .hero, .section, .footer { border-color: #ddd !important; }
+      .hero { padding: 20px 0 !important; }
+      .hero::before, .hero::after { display: none !important; }
+      .card, .step, .prayer-card, .checklist-card, .progress-card, .material-card, .ritual-text, .quote {
+        background: #fff !important;
+        color: #111 !important;
+        border-color: #ccc !important;
+        box-shadow: none !important;
+      }
+      h1, h2, h3, .hero-subtitle, .prayer-text, .ritual-text, .quote { color: #111 !important; }
+      .eyebrow, .step-date, .badge { color: #555 !important; }
+      a { text-decoration: none; color: #111; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#hero">
+        <span class="brand-mark">☉</span>
+        Солнцестояние 2026
+      </a>
+      <nav class="nav" aria-label="Навигация по странице">
+        <a href="#materials">Материалы</a>
+        <a href="#steps">Практики</a>
+        <a href="#prayers">Молитвы</a>
+        <a href="#checklist">Чек-лист</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="badge"><span></span> 21–22 декабря 2026 · 23:50 мск</div>
+        <h1>Зимнее солнцестояние</h1>
+        <p class="hero-subtitle">Практики возвращения света</p>
+        <p class="hero-lead">
+          Самый тёмный день года — точка поворота. Четыре дня, когда можно очистить пространство,
+          отпустить старое и заложить намерения на новый год. Всё, что нужно, уже есть дома.
+        </p>
+        <div class="hero-meta">
+          <span>Церковные свечи</span>
+          <span>Святая вода</span>
+          <span>Соль</span>
+          <span>Бумага</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">К практикам</a>
+          <a class="btn btn-secondary" href="#materials">Что понадобится</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="materials">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Подготовка</span>
+          <h2 class="section-title">Что понадобится</h2>
+          <p class="section-lead">Ничего покупать не нужно. Используйте то, что уже есть дома.</p>
+        </div>
+
+        <div class="materials-grid">
+          <div class="material-card">
+            <span class="material-num">01</span>
+            <div><strong>Церковные свечи</strong><small>для очищения и намерений</small></div>
+          </div>
+          <div class="material-card">
+            <span class="material-num">02</span>
+            <div><strong>Спички</strong><small>чтобы зажигать свечи</small></div>
+          </div>
+          <div class="material-card">
+            <span class="material-num">03</span>
+            <div><strong>Святая вода</strong><small>для ритуала с водой</small></div>
+          </div>
+          <div class="material-card">
+            <span class="material-num">04</span>
+            <div><strong>Обычная чистая вода</strong><small>если святой нет под рукой</small></div>
+          </div>
+          <div class="material-card">
+            <span class="material-num">05</span>
+            <div><strong>Соль</strong><small>для очищения пространства и тела</small></div>
+          </div>
+          <div class="material-card">
+            <span class="material-num">06</span>
+            <div><strong>Лист бумаги и ручка</strong><small>для отпускания и желаний</small></div>
+          </div>
+        </div>
+
+        <p class="note-line"><strong>Время:</strong> солнцестояние — в ночь с 21 на 22 декабря 2026 года, около 23:50 по Москве.</p>
+      </div>
+    </section>
+
+    <section class="section" id="steps">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Практики по дням</span>
+          <h2 class="section-title">Четыре шага к новому циклу</h2>
+          <p class="section-lead">Делайте спокойно, без спешки. Важен не идеальный порядок, а ваше намерение.</p>
+        </div>
+
+        <div class="steps">
+
+          <article class="step">
+            <div class="step-date">
+              <span class="step-num">01</span>
+              До 21 декабря
+            </div>
+            <div>
+              <h3>Очищение пространства</h3>
+              <ul>
+                <li><strong>Генеральная уборка.</strong> Уберите лишнее, вымойте полы, проветрите комнаты.</li>
+                <li><strong>Очищение водой и солью.</strong> Вымойте полы с добавлением соли. Затем обрызгайте углы дома и порог смесью чистой воды и соли. Можно использовать святую воду.</li>
+                <li><strong>Свеча в доме.</strong> Зажгите церковную свечу и обойдите с ней дом по часовой стрелке: от входной двери — через все комнаты — обратно к двери. В каждой комнате ненадолго остановитесь и мысленно скажите:</li>
+              </ul>
+              <div class="ritual-text">«Огонь очищает дом, тьма уходит, свет входит. Мир дому сему. Аминь».</div>
+              <p>Свечу погасите, накрыв пламя, не задувая.</p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-date">
+              <span class="step-num">02</span>
+              21 декабря, после заката
+            </div>
+            <div>
+              <h3>Ритуал с водой на привлечение удачи</h3>
+              <ul>
+                <li><strong>До захода солнца</strong> поставьте стакан с чистой водой на подоконник. Используйте святую или обычную чистую воду. Можно добавить в воду щепотку соли.</li>
+                <li><strong>Когда солнце сядет за горизонт</strong>, возьмите стакан с водой в руки и наклонитесь над ним.</li>
+                <li><strong>Наговорите над водой слова</strong> — читайте над самой гладью, чтобы дыхание вызывало рябь на воде:</li>
+              </ul>
+              <div class="ritual-text">«Силу Солнца Вода впитала. Воду выпью, силу себе возьму. Солнце дольше гореть будет — удача моя возрастёт. Ночь убывает — удача прибывает».</div>
+              <ul>
+                <li><strong>Зажгите церковную свечу</strong> и подержите её рядом со стаканом. Можно обнести свечой вокруг стакана по часовой стрелке.</li>
+                <li><strong>Выпейте воду</strong> сразу после прочтения заговора. Сделайте это осознанно, представляя, что вместе с водой вы принимаете силу и удачу.</li>
+              </ul>
+              <p>Свечу погасите, накрыв пламя, не задувая.</p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-date">
+              <span class="step-num">03</span>
+              Ночь с 21 на 22 декабря, до 23:50 мск
+            </div>
+            <div>
+              <h3>Очищение тела и души</h3>
+              <p><strong>Ванна с солью.</strong> Примите ванну с добавлением соли. Перед погружением скажите:</p>
+              <div class="ritual-text">«Вода смывает усталость, обиды и всё тяжёлое, что накопилось за год. Свет входит, тьма уходит. Аминь».</div>
+
+              <p><strong>Ритуал с четырьмя стихиями.</strong></p>
+              <ol class="mini-steps">
+                <li>Поставьте перед собой свечу, чашку с солью и чашку с водой.</li>
+                <li>Зажгите свечу и проведите ею вокруг себя, произнося:</li>
+              </ol>
+              <div class="ritual-text">«Огнём и Воздухом я очищаю себя и свою жизнь, пусть всё злое покинет меня. Огнём и Воздухом я освящаю себя и свою жизнь, пусть будет со мной только благо».</div>
+              <ol class="mini-steps" start="3">
+                <li>Смешайте соль с водой. Окуная пальцы в эту воду, брызгайте на себя и вокруг со словами:</li>
+              </ol>
+              <div class="ritual-text">«Землёй и Водой я очищаю себя и свою жизнь, пусть всё злое покинет меня. Землёй и Водой я освящаю себя и свою жизнь, пусть будет со мной только благо».</div>
+              <p>Поблагодарите силы своими словами.</p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-date">
+              <span class="step-num">04</span>
+              Ночь с 21 на 22 декабря, после 23:50 мск
+            </div>
+            <div>
+              <h3>Отпускание старого</h3>
+              <p>Напишите на листе бумаги всё, от чего хотите избавиться: негативные эмоции, страхи, долги, обиды, повторяющиеся ситуации.</p>
+              <p>Сожгите лист над пламенем свечи, представляя, как всё плохое уходит. Пепел развейте по ветру или смойте водой.</p>
+              <div class="ritual-text">«Я отпускаю старое. Оно уходит с огнём. Я освобождаю место для нового. Аминь».</div>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-date">
+              <span class="step-num">05</span>
+              22 декабря 2026, после солнцестояния
+            </div>
+            <div>
+              <h3>Наполнение новым</h3>
+              <ul>
+                <li><strong>Лист желаний.</strong> Напишите на листе бумаги три своих истинных желания — то, что хотите привлечь в свою жизнь: работу, финансовое благополучие, знакомство, здоровье, мир в семье. Пишите от сердца, в настоящем времени, как будто это уже есть. Лист сохраните: положите в шкатулку, кошелёк или под подушку.</li>
+                <li><strong>Свеча намерений.</strong> Зажгите свечу и, глядя на пламя, проговорите свои намерения на будущий год. Дайте свече безопасно догореть или погасите, накрыв пламя.</li>
+                <li><strong>План на 12 месяцев.</strong> На отдельном листе распишите по месяцам, что хотите пережить в новом году: события, ощущения, встречи, дела. Держите лист на видном месте.</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="prayers">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Благословение</span>
+          <h2 class="section-title">Молитва на благословение</h2>
+        </div>
+
+        <div class="prayer-grid">
+          <div class="prayer-card">
+            <h3>Отче наш</h3>
+            <p class="prayer-text">
+              Отче наш, Иже еси на небесех! Да святится имя Твое; да приидет Царствие Твое; да будет воля Твоя, яко на небеси и на земли. Хлеб наш насущный даждь нам днесь; и остави нам долги наша, якоже и мы оставляем должником нашим; и не введи нас во искушение, но избави нас от лукаваго. Яко Твое есть Царство и сила и слава во веки. Аминь.
+            </p>
+          </div>
+          <div class="prayer-card">
+            <h3>Короткая молитва</h3>
+            <p class="prayer-text">
+              Господи Боже, благослови меня на добрые перемены, на мир в душе, на здоровье, на достаток и на встречу с добрым человеком. Благослови мой дом, мои дела и мой путь. Аминь.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="checklist">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Контроль</span>
+          <h2 class="section-title">Чек-лист практик</h2>
+          <p class="section-lead">Отмечайте выполненные шаги. Прогресс сохраняется в браузере.</p>
+        </div>
+
+        <div class="checklist-wrap">
+          <div class="checklist-card">
+            <div class="checklist">
+              <label><input type="checkbox" data-id="clean"><span>Уборка и проветривание до 21 декабря</span></label>
+              <label><input type="checkbox" data-id="salt-floor"><span>Полы и углы с солью</span></label>
+              <label><input type="checkbox" data-id="candle-house"><span>Свеча по часовой стрелке по дому</span></label>
+              <label><input type="checkbox" data-id="water-window"><span>Вода на подоконнике до заката</span></label>
+              <label><input type="checkbox" data-id="water-spell"><span>Заговор над водой и выпить воду</span></label>
+              <label><input type="checkbox" data-id="salt-bath"><span>Ванна с солью</span></label>
+              <label><input type="checkbox" data-id="elements"><span>Ритуал четырёх стихий</span></label>
+              <label><input type="checkbox" data-id="burn"><span>Сжигание листа старого</span></label>
+              <label><input type="checkbox" data-id="wishes"><span>Лист трёх желаний</span></label>
+              <label><input type="checkbox" data-id="intention-candle"><span>Свеча намерений</span></label>
+              <label><input type="checkbox" data-id="plan"><span>План на 12 месяцев</span></label>
+            </div>
+          </div>
+
+          <aside class="progress-card">
+            <h3>Прогресс</h3>
+            <p class="progress-text" id="progress">Выполнено 0 из 11</p>
+            <button class="reset-btn" id="reset" type="button">Сбросить отметки</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Зимнее солнцестояние 2026</strong> · 21–22 декабря</div>
+      <div>Пусть свет возвращается — в дом, в тело, в душу.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const checks = Array.from(document.querySelectorAll('.checklist input[type="checkbox"]'));
+      const progress = document.getElementById('progress');
+      const reset = document.getElementById('reset');
+      const key = 'solstice-checklist-2026';
+
+      function update() {
+        const done = checks.filter(function (c) { return c.checked; }).length;
+        progress.textContent = 'Выполнено ' + done + ' из ' + checks.length;
+      }
+
+      function save() {
+        const state = {};
+        checks.forEach(function (c) {
+          state[c.dataset.id] = c.checked;
+        });
+        try {
+          localStorage.setItem(key, JSON.stringify(state));
+        } catch (e) {}
+        update();
+      }
+
+      function load() {
+        try {
+          const raw = localStorage.getItem(key);
+          if (!raw) return;
+          const state = JSON.parse(raw);
+          checks.forEach(function (c) {
+            if (state[c.dataset.id]) c.checked = true;
+          });
+        } catch (e) {}
+        update();
+      }
+
+      checks.forEach(function (c) {
+        c.addEventListener('change', save);
+      });
+
+      if (reset) {
+        reset.addEventListener('click', function () {
+          checks.forEach(function (c) { c.checked = false; });
+          save();
+        });
+      }
+
+      load();
+    })();
+  </script>
+</body>
+</html>
